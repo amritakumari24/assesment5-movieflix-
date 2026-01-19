@@ -1,0 +1,12 @@
+.movie-card {
+    background: white;
+    padding: 10px;
+}
+
+.movie-card img {
+    width: 100%;
+}
+
+.fav.active {
+    background: red;
+}
